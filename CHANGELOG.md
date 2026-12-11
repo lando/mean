@@ -1,5 +1,6 @@
 ## {{ UNRELEASED_VERSION }} - [{{ UNRELEASED_DATE }}]({{ UNRELEASED_LINK }})
 
+* Updated to [@lando/node@1.7.0](https://github.com/lando/node/releases/tag/v1.7.0)
 * Fixed MySQL 8.2+ startup failure by replacing removed `expire_logs_days` with `binlog_expire_logs_seconds`
 * Fixed `mysql:8` startup failure by using the MySQL 8 config instead of the 5.7 config
 
