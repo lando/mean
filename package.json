@@ -45,9 +45,9 @@
   "dependencies": {
     "@lando/mariadb": "^1.8.0",
     "@lando/mongo": "^1.4.0",
-    "@lando/mysql": "^1.6.0",
+    "@lando/mysql": "^1.6.1",
     "@lando/node": "^1.7.0",
-    "@lando/postgres": "^1.6.0",
+    "@lando/postgres": "^1.6.1",
     "lodash": "^4.17.21"
   },
   "devDependencies": {

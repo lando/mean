@@ -2,9 +2,10 @@
 
 * Updated to [@lando/mariadb@1.8.0](https://github.com/lando/mariadb/releases/tag/v1.8.0) for MariaDB 11.8 support
 * Updated to [@lando/node@1.7.0](https://github.com/lando/node/releases/tag/v1.7.0) for Node.js 24–26 support and restored Yarn on Node.js 26
-* Updated to [@lando/postgres@1.6.0](https://github.com/lando/postgres/releases/tag/v1.6.0) for PostgreSQL 17 support
+* Updated to [@lando/postgres@1.6.1](https://github.com/lando/postgres/releases/tag/v1.6.1) for PostgreSQL 17 support
 * Fixed MySQL 8.2+ startup failure by replacing removed `expire_logs_days` with `binlog_expire_logs_seconds`
 * Fixed `mysql:8` startup failure by using the MySQL 8 config instead of the 5.7 config
+* Updated to [@lando/mysql@1.6.1](https://github.com/lando/mysql/releases/tag/v1.6.1)
 
 ## v1.5.0 - [September 4, 2025](https://github.com/lando/mean/releases/tag/v1.5.0)
 
