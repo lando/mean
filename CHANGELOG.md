@@ -1,5 +1,7 @@
 ## {{ UNRELEASED_VERSION }} - [{{ UNRELEASED_DATE }}]({{ UNRELEASED_LINK }})
 
+## v1.5.1 - [December 12, 2026](https://github.com/lando/mean/releases/tag/v1.5.1)
+
 * Updated to [@lando/mariadb@1.8.0](https://github.com/lando/mariadb/releases/tag/v1.8.0) for MariaDB 11.8 support
 * Updated to [@lando/node@1.7.0](https://github.com/lando/node/releases/tag/v1.7.0) for Node.js 24–26 support and restored Yarn on Node.js 26
 * Updated to [@lando/postgres@1.6.1](https://github.com/lando/postgres/releases/tag/v1.6.1) for PostgreSQL 17 support
